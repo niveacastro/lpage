@@ -1,0 +1,322 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Ebook A Fórmula Perfeita — 20 receitas exclusivas de blends | Rainha dos Blends</title>
+  <meta name="description" content="Aprenda a combinar óleos essenciais doTERRA com segurança e sem complicação. 20 receitas exclusivas, tabela de diluições e rotinas práticas. Entrega imediata." />
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <meta property="og:title" content="Ebook A Fórmula Perfeita — 20 receitas exclusivas de blends">
+  <meta property="og:description" content="Blends prontos, diluições corretas e rotinas simples. Baixe agora e comece hoje.">
+  <meta property="og:type" content="product">
+  <meta property="og:image" content="assets/capa-ebook-formula-perfeita.png">
+  <meta property="og:locale" content="pt_BR">
+
+  <style>
+    :root{
+      --bg:#ffffff;            /* fundo claro */
+      --surface:#f7fbf9;       /* cartões e seções suaves */
+      --surface-2:#eef6f2;     /* realce suave */
+      --brand:#2fbf71;         /* verde destaque */
+      --text:#1c2b24;          /* texto principal escuro */
+      --muted:#5b6f65;         /* texto secundário */
+      --border:#d7e6df;        /* borda clara */
+      --accent:#d4a373;        /* dourado suave para selos */
+      --shadow:0 10px 30px rgba(0,0,0,.08);
+      --radius:18px;
+      --max:1100px;
+    }
+    *{box-sizing:border-box}
+    html,body{margin:0;padding:0;background:var(--bg);color:var(--text);font-family:Inter,system-ui,-apple-system,Segoe UI,Roboto,Helvetica,Arial,sans-serif}
+    img{max-width:100%;height:auto;border-radius:12px}
+    a{color:inherit;text-decoration:none}
+    .wrap{max-width:var(--max);margin:0 auto;padding:24px}
+    header{position:sticky;top:0;background:rgba(255,255,255,.85);backdrop-filter:blur(8px);border-bottom:1px solid var(--border);z-index:30}
+    .nav{display:flex;align-items:center;justify-content:space-between;padding:14px 24px}
+    .brand{display:flex;gap:12px;align-items:center}
+    .logo{width:40px;height:40px;border-radius:12px;background:linear-gradient(135deg,var(--brand),#6ee7a9)}
+    .brand h1{font-size:16px;margin:0;font-weight:800;letter-spacing:.2px}
+    .cta-min{display:inline-flex;gap:10px;align-items:center;background:var(--brand);color:#06361f;padding:10px 16px;border-radius:999px;font-weight:800;border:1px solid #0e6a44;box-shadow:var(--shadow)}
+    .cta-min:hover{transform:translateY(-1px)}
+    /* hero */
+    .hero{padding:54px 24px;background:linear-gradient(180deg,#ffffff 0%, #f5fbf8 100%)}
+    .hero-grid{display:grid;grid-template-columns:1.1fr .9fr;gap:40px;align-items:center}
+    .kicker{display:inline-flex;gap:8px;align-items:center;background:#ebf6f1;border:1px solid var(--border);color:#167a45;padding:8px 12px;border-radius:999px;font-weight:700}
+    .kicker .pill{background:#d9f3e6;color:#0e6a44;padding:2px 8px;border-radius:999px;border:1px solid #b4e8cf}
+    .hero h2{font-size:40px;line-height:1.1;margin:18px 0 10px}
+    .hero p{color:var(--muted);font-size:18px;margin:0 0 18px}
+    .price{display:flex;gap:14px;align-items:baseline;margin:14px 0 24px}
+    .price .now{font-size:36px;font-weight:900;color:#0f7d47}
+    .price .split{font-size:14px;color:var(--muted)}
+    .badges{display:flex;gap:10px;flex-wrap:wrap;margin:16px 0}
+    .badge{background:#eef7f2;border:1px solid var(--border);color:#0e6a44;padding:8px 12px;border-radius:10px;font-size:13px}
+    .cta{display:flex;gap:14px;flex-wrap:wrap}
+    .btn{display:inline-flex;gap:12px;align-items:center;justify-content:center;padding:16px 22px;border-radius:14px;font-weight:900;letter-spacing:.2px;border:1px solid transparent;box-shadow:var(--shadow);transition:.2s ease}
+    .btn-primary{background:var(--brand);color:#06361f;border-color:#0e6a44}
+    .btn-primary:hover{transform:translateY(-2px)}
+    .btn-ghost{background:#ffffff;border:1px solid var(--border);color:#0e6a44}
+    .cover{background:var(--surface);padding:18px;border:1px solid var(--border);border-radius:var(--radius)}
+    .cover img{box-shadow:0 15px 30px rgba(0,0,0,.06)}
+    /* social proof bar */
+    .proof{background:#ffffff;border-top:1px solid var(--border);border-bottom:1px solid var(--border)}
+    .proof .items{display:flex;gap:20px;flex-wrap:wrap;align-items:center;justify-content:center;font-size:13px;color:#0e6a44;padding:10px 0}
+    .items span{display:inline-flex;gap:8px;align-items:center;background:#eef7f2;border:1px solid var(--border);border-radius:999px;padding:6px 10px}
+    /* sections */
+    section{padding:56px 24px;border-top:1px solid var(--border)}
+    h3.section-title{font-size:28px;margin:0 0 14px}
+    p.lead{color:var(--muted);font-size:17px;margin:0 0 22px}
+    .grid-3{display:grid;grid-template-columns:repeat(3,1fr);gap:22px}
+    .card{background:var(--surface);border:1px solid var(--border);border-radius:var(--radius);padding:20px}
+    .card h4{margin:0 0 8px;font-size:18px}
+    .card p{margin:0;color:var(--muted);font-size:15px}
+    .list{display:grid;gap:10px;margin:16px 0 0}
+    .list li{list-style:none;padding-left:26px;position:relative;color:#1c2b24}
+    .list li::before{content:"✓";position:absolute;left:0;top:0;color:#0e6a44;font-weight:900}
+    .bonus{border-left:4px solid var(--accent);background:#fff7ed;border:1px solid #fde1c2;border-radius:12px;padding:14px 16px;color:#7a4e1e}
+    .quotes{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
+    .quote{background:#ffffff;border:1px solid var(--border);border-radius:16px;padding:18px;box-shadow:var(--shadow)}
+    .quote b{display:block;margin-bottom:6px}
+    .pricing{display:grid;grid-template-columns:1.1fr .9fr;gap:22px;align-items:start}
+    .price-card{background:#ffffff;border:1px solid var(--border);border-radius:18px;padding:22px;box-shadow:var(--shadow)}
+    .price-row{display:flex;align-items:baseline;gap:14px;margin:12px 0 8px}
+    .price-big{font-size:44px;font-weight:900;color:#0f7d47}
+    .price-sub{color:var(--muted)}
+    .secure{display:flex;gap:10px;align-items:center;color:#0e6a44;margin-top:12px;font-size:13px}
+    .seal{display:inline-flex;gap:10px;align-items:center;background:var(--surface);border:1px dashed #b2d8c7;color:#0e6a44;padding:10px 14px;border-radius:12px}
+    .faq{display:grid;gap:10px}
+    details{background:#ffffff;border:1px solid var(--border);border-radius:12px;padding:14px;box-shadow:var(--shadow)}
+    details[open]{background:#fefefe}
+    summary{cursor:pointer;font-weight:800}
+    footer{padding:40px 24px;color:#5b6f65;border-top:1px solid var(--border);background:#ffffff}
+    .foot{display:flex;gap:16px;flex-wrap:wrap;align-items:center;justify-content:space-between}
+    .legal{font-size:12px;color:#7e9289}
+    .float-wa{
+      position:fixed;right:18px;bottom:18px;z-index:50;
+      background:#25D366;color:#06361f;padding:14px;border-radius:999px;
+      display:inline-flex;gap:10px;align-items:center;font-weight:900;
+      box-shadow:0 10px 30px rgba(0,0,0,.18);border:1px solid #128C7E;
+    }
+    .float-wa:hover{transform:translateY(-2px)}
+    @media (max-width: 980px){
+      .hero-grid, .pricing{grid-template-columns:1fr}
+      .grid-3, .quotes{grid-template-columns:1fr}
+      .hero h2{font-size:34px}
+      .cta-min span.short{display:none}
+    }
+  </style>
+</head>
+<body>
+
+  <header>
+    <div class="nav wrap">
+      <div class="brand">
+        <div class="logo" aria-hidden="true"></div>
+        <h1>Rainha dos Blends</h1>
+      </div>
+      <div style="display:flex;gap:10px">
+        <a class="cta-min" href="https://sun.eduzz.com/1858115" target="_blank" rel="noopener">Comprar</a>
+        <a class="cta-min" style="background:#25D366;color:#08351f;border-color:#128C7E" href="https://wa.me/559292592360?text=Oi%2C%20quero%20o%20e-book%20A%20F%C3%B3rmula%20Perfeita%20e%20saber%20sobre%20a%20consultoria.%20Vim%20da%20landing.%20" target="_blank" rel="noopener">
+          <span class="short">WhatsApp</span> Consultoria
+        </a>
+      </div>
+    </div>
+  </header>
+
+  <section class="hero">
+    <div class="wrap hero-grid">
+      <div>
+        <span class="kicker"><span class="pill">NOVO</span> e-book digital</span>
+        <h2>A Fórmula Perfeita: <br>20 receitas exclusivas de blends</h2>
+        <p>Aprenda a combinar óleos essenciais doTERRA com segurança e sem complicação. Receitas prontas, diluições corretas e rotinas simples para sono, foco e estresse.</p>
+        <div class="price">
+          <div class="now">R$ 19,90</div>
+          <div class="split">ou 4x de R$ 5,34 no cartão</div>
+        </div>
+
+        <div class="badges">
+          <span class="badge">Entrega imediata</span>
+          <span class="badge">Acesso vitalício</span>
+          <span class="badge">PDF compatível no celular</span>
+          <span class="badge">Conteúdo educativo</span>
+        </div>
+
+        <div class="cta" style="margin-top:10px">
+          <a class="btn btn-primary" href="https://sun.eduzz.com/1858115" target="_blank" rel="noopener" aria-label="Comprar o ebook agora">
+            📘 Receber meu e-book agora
+          </a>
+          <a class="btn btn-ghost" href="https://wa.me/559292592360?text=Oi%2C%20quero%20o%20e-book%20A%20F%C3%B3rmula%20Perfeita%20e%20saber%20sobre%20a%20consultoria.%20Vim%20da%20landing.%20" target="_blank" rel="noopener">Falar no WhatsApp</a>
+        </div>
+      </div>
+
+      <div class="cover" aria-label="Mockup do e-book">
+        <picture>
+          <source srcset="assets/capa-ebook-formula-perfeita.webp" type="image/webp">
+          <img src="assets/capa-ebook-formula-perfeita.png" alt="Capa do e-book A Fórmula Perfeita">
+        </picture>
+      </div>
+    </div>
+  </section>
+
+  <div class="proof">
+    <div class="wrap items">
+      <span>⭐ Conteúdo prático para iniciantes</span>
+      <span>🌿 Pensado para doTERRA</span>
+      <span>🔒 Checkout seguro (Eduzz)</span>
+      <span>📲 Suporte no WhatsApp</span>
+    </div>
+  </div>
+
+  <section id="beneficios">
+    <div class="wrap">
+      <h3 class="section-title">Por que este e-book é diferente?</h3>
+      <p class="lead">Feito pela @rainhadosblends para quem deseja começar <b>hoje</b>: simples, direto e seguro — sem fórmulas confusas.</p>
+      <div class="grid-3">
+        <div class="card">
+          <h4>Receitas que funcionam</h4>
+          <p>20 blends testados para objetivos do dia a dia: sono, foco, energia, estresse e bem-estar.</p>
+        </div>
+        <div class="card">
+          <h4>Diluições sem erro</h4>
+          <p>Tabela por frasco (10/15/30 ml) e orientações de uso para aplicar com confiança.</p>
+        </div>
+        <div class="card">
+          <h4>Rotinas em 2 minutos</h4>
+          <p>Rotinas rápidas de manhã/noite e “blend de bolso” para manter o hábito.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="conteudo">
+    <div class="wrap">
+      <h3 class="section-title">O que você recebe</h3>
+      <div class="grid-3">
+        <div class="card">
+          <h4>📘 20 receitas exclusivas</h4>
+          <ul class="list">
+            <li>Sono profundo (3 níveis)</li>
+            <li>Foco & produtividade</li>
+            <li>Calma imediata (roll-on)</li>
+            <li>Energia da manhã</li>
+            <li>Respira melhor</li>
+          </ul>
+        </div>
+        <div class="card">
+          <h4>🧪 Tabela de diluições</h4>
+          <ul class="list">
+            <li>10 ml • 15 ml • 30 ml</li>
+            <li>Guia de segurança e teste de toque</li>
+            <li>Cuidados e armazenamento</li>
+          </ul>
+        </div>
+        <div class="card">
+          <h4>🗓️ Rotinas práticas</h4>
+          <ul class="list">
+            <li>Manhã, trabalho e noite</li>
+            <li>Checklist de 7 dias para começar</li>
+            <li>Pronto para usar com doTERRA</li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="bonus" style="margin-top:18px">
+        <b>🎁 Bônus recomendado:</b> vídeo-aulas com o passo a passo dos 20 blends (oferta especial no checkout).
+      </div>
+    </div>
+  </section>
+
+  <section id="depoimentos">
+    <div class="wrap">
+      <h3 class="section-title">Resultados de quem já aplicou</h3>
+      <p class="lead">Textos curtos e objetivos (evitar alegações de cura; foco em rotina e percepção pessoal).</p>
+      <div class="quotes">
+        <div class="quote">
+          <b>“Comecei pela rotina do sono e dormi melhor já na 2ª noite.”</b>
+          <span>— L., Manaus</span>
+        </div>
+        <div class="quote">
+          <b>“A tabela de diluições salvou! Eu sempre errava nas medidas.”</b>
+          <span>— M., São Paulo</span>
+        </div>
+        <div class="quote">
+          <b>“Uso o blend de foco antes das reuniões. Me ajudou a manter o ritmo.”</b>
+          <span>— A., Curitiba</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="comprar">
+    <div class="wrap pricing">
+      <div class="price-card">
+        <h3 class="section-title" style="margin:0">Acesse agora</h3>
+        <div class="price-row">
+          <div class="price-big">R$ 19,90</div>
+          <div class="price-sub">ou 4x de R$ 5,34</div>
+        </div>
+        <ul class="list" style="margin-top:10px">
+          <li>Download imediato (PDF)</li>
+          <li>Acesso vitalício às atualizações</li>
+          <li>Compatível com celular e computador</li>
+        </ul>
+        <div class="cta" style="margin-top:18px">
+          <a class="btn btn-primary" href="https://sun.eduzz.com/1858115" target="_blank" rel="noopener">Comprar com segurança</a>
+          <a class="btn btn-ghost" href="https://wa.me/559292592360?text=Oi%2C%20quero%20o%20e-book%20A%20F%C3%B3rmula%20Perfeita%20e%20saber%20sobre%20a%20consultoria.%20Vim%20da%20landing.%20" target="_blank" rel="noopener">Tirar dúvidas no WhatsApp</a>
+        </div>
+        <div class="secure">
+          🔒 Pagamento seguro via Eduzz • 📧 Suporte: niveacastro41@gmail.com
+        </div>
+      </div>
+
+      <div class="card">
+        <h4>Quem é a Rainha dos Blends?</h4>
+        <p class="lead" style="margin-top:6px">Nívea Castro — especialista em rotinas simples com óleos essenciais doTERRA. Criadora do perfil <b>@rainhadosblends</b> e da linha <b>Gotas da Floresta</b>.</p>
+        <picture>
+          <source srcset="assets/nivea-castro.webp" type="image/webp">
+          <img src="assets/nivea-castro.jpg" alt="Nívea Castro - Rainha dos Blends">
+        </picture>
+        <div class="seal" style="margin-top:14px">🌿 Educação em aromaterapia prática • sem complicação</div>
+      </div>
+    </div>
+  </section>
+
+  <section id="faq">
+    <div class="wrap">
+      <h3 class="section-title">Perguntas frequentes</h3>
+      <div class="faq">
+        <details>
+          <summary>Como recebo o e-book?</summary>
+          <p>Após a compra, você recebe o link de download imediatamente por e-mail. Guarde seu acesso; o arquivo é seu para sempre.</p>
+        </details>
+        <details>
+          <summary>Serve para iniciantes?</summary>
+          <p>Sim. O material traz tabela de diluições por frasco, guia de segurança e rotinas simples para começar hoje.</p>
+        </details>
+        <details>
+          <summary>Posso usar com óleos doTERRA?</summary>
+          <p>Sim. As receitas são pensadas para uso com doTERRA, seguindo boas práticas de segurança.</p>
+        </details>
+        <details>
+          <summary>É conteúdo médico?</summary>
+          <p>Não. É um conteúdo educativo e não substitui orientação médica. Em caso de condições de saúde, consulte seu profissional.</p>
+        </details>
+      </div>
+    </div>
+  </section>
+
+  <a class="float-wa" href="https://wa.me/559292592360?text=Oi%2C%20quero%20o%20e-book%20A%20F%C3%B3rmula%20Perfeita%20e%20saber%20sobre%20a%20consultoria.%20Vim%20da%20landing.%20" target="_blank" rel="noopener" aria-label="Abrir WhatsApp da Nívea">
+    💬 WhatsApp
+  </a>
+
+  <footer>
+    <div class="wrap foot">
+      <div>© <span id="y"></span> Rainha dos Blends — Nívea Castro</div>
+      <div class="legal">Este site utiliza conteúdo educativo. Óleos essenciais exigem uso responsável e seguro.</div>
+    </div>
+  </footer>
+
+  <script>document.getElementById('y').textContent = new Date().getFullYear();</script>
+</body>
+</html>
